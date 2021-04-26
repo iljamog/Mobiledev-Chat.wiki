@@ -1,1 +1,1 @@
-Võrgulahenduseks kasutame Google Firebase. Hetkel kasutame seda selleks, et salvestada andmebaasi erinevaid andmeid.
+Võrgulahenduseks kasutame Google Firebase. Hetkel kasutame seda selleks, et salvestada andmebaasi erinevaid andmeid. Andmeid salvestatakse JSON-i formaadis ja sünkroonitakse reaalajas iga ühendatud kliendiga. 

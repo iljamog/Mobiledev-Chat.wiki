@@ -1,0 +1,1 @@
+Võrgulahenduseks kasutame Google Firebase. Hetkel kasutame seda selleks, et salvestada andmebaasi erinevaid andmeid.

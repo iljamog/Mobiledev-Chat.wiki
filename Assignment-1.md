@@ -1,1 +1,1 @@
-Instructions to run the app are in the README.md
+Seadistamise juhendid on README.md failis

@@ -1,1 +1,1 @@
-Programmeerimiskeeleks on Javascript ning kasutame React-Native raamistikku. React-Native sarnaneb suuresti tavalisele Reactile, kuid React-Native'i kasutatakse mobiilirakenduste ehitamiseks ning tavalist Reacti web developmentiks. 
+Programmeerimiskeeleks on Javascript ning kasutame React-Native raamistikku. React-Native sarnaneb suuresti tavalisele Reactile, kuid React-Native'i kasutatakse mobiilirakenduste ehitamiseks ning tavalist Reacti web developmentiks.

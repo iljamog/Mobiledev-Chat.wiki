@@ -1,1 +1,1 @@
-Mikrofoni ja kaamera kasutamiseks kasutasime Expo enda AV ja Camera API-d/componenti?
+Mikrofoni kasutamiseks kasutasime Expo AV ning Expo Audio teeki.

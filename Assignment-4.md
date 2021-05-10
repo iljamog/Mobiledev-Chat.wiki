@@ -1,1 +1,1 @@
-Mikrofoni kasutamiseks kasutasime Expo AV ning Expo Audio teeki.
+Mikrofoni kasutamiseks kasutasime Expo AV ning Expo Audio teeki. Salvestuse käsitlemiseks lisaks kasutasime Expo FileSystem teeki, kuna React Native ise ei toeta dünaamilist failide laadimist.

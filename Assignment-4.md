@@ -1,3 +1,3 @@
 Mikrofoni kasutamiseks kasutasime Expo AV ning Expo Audio teeki. Salvestuse käsitlemiseks lisaks kasutasime Expo FileSystem teeki, kuna React Native ise ei toeta dünaamilist failide laadimist.
 
-Raskeimaks osutus salvestuse käsitlus, kuna polnud selge, kas see reaalselt eksisteerib v
+Raskeimaks osutus salvestuse käsitlus, kuna polnud selge, kas see reaalselt eksisteerib või salvestatud Cache'sse  ja on ka koheselt kustutatud või kättesaamatu. Vastavalt ei saanud me seda mängima, saadetud jms. Meie app'i puhul, kuna kasutatud GiftedChat'i, polnud välja arendatud ning meie oskustega oli väga keeruline teha lahendus, mida oskaksime integreerida GiftedChat'ti. Audiofaili saatmine / kättesaamine ei olnud väga keeruline, kuna Firebase'i back-end on üpris lihtne kasutuses.

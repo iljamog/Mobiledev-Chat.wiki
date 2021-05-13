@@ -1,1 +1,3 @@
-AR
+Selle aine jooksul, kõige keerulisemaks alateemaks osutus AR. Seda põhjusel, et kõik teegid / projektid on viimati uuendatud umbes kaks aastat tagasi, mis töötavad koos React Native'ga. Seoses meie versioonidega projektis oli väga raske leida midagi, mis meie projektiga kokku sobiks. Arvestades seda, otsustasime seda teha eraldiseisva projektina kasutades ViroMedia platvormi. Olnud vananenud või mitte populaarne oli vähe abistavaid materjale, kuid saime programmi töötama ning AR kogemust teiselt poolt kaamerat saime kätte.
+
+Link projektile: https://github.com/iljamog/ViroSample
